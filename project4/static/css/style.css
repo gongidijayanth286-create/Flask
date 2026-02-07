@@ -1,0 +1,13 @@
+body{
+    background-color: brown;
+}
+table{
+    border: black;
+}
+th{
+    background-color: beige;
+}
+tr{
+    background-color: aquamarine;
+    color: black;
+}
